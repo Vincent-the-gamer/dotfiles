@@ -1,5 +1,8 @@
-<h1 align="center">dotfiles</h1>
-<p align="center">My dotfiles.</p>
+<div align="center">
+  <img width="1376" height="768" alt="illya-whale-pinkroom-b" src="https://github.com/user-attachments/assets/ecbecad0-f033-48ec-91a4-17fc92e2e457" />
+  <h1>dotfiles</h1>
+  <p>My dotfiles.</p>
+</div>
 
 # Notice
 
