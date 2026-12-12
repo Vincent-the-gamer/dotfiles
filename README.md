@@ -14,6 +14,11 @@ Otherwise, use it's original name.
 
 ## AI Agent
 
+> [!IMPORTANT]
+> 1. Replace all {{username}} to your username in `config.yml`
+>
+> 2. The path format is for *nix OS, for Windows, let your agent modify it.
+
 I use [Oh My Pi](https://github.com/can1357/oh-my-pi), config [here](./oh-my-pi/.omp/agent/config.yml).
 
 # macOS Setup

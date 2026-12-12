@@ -77,9 +77,9 @@ bash:
       approval: deny
     - match: rm -rf /Users/
       approval: deny
-    - match: rm -rf /Users/guifeng
+    - match: rm -rf /Users/{{username}}
       approval: deny
-    - match: rm -rf /Users/guifeng/
+    - match: rm -rf /Users/{{username}}/
       approval: deny
     - match: rm -rf /home
       approval: deny
@@ -601,7 +601,7 @@ toolInterceptor:
     - tools:
         - bash
         - eval
-      pattern: \brm\s+(?=(?:[^\s]+\s+)*-[^\s]*[rR][^\s]*\s)[^\n]*?(?:\s|^)["']?(?:~|\$HOME|\$\{HOME\}|/Users|/Users/guifeng|/home)/?(?=["']?(?:\s|$))
+      pattern: \brm\s+(?=(?:[^\s]+\s+)*-[^\s]*[rR][^\s]*\s)[^\n]*?(?:\s|^)["']?(?:~|\$HOME|\$\{HOME\}|/Users|/Users/{{username}}|/home)/?(?=["']?(?:\s|$))
       flags: i
       message: "Blocked by safety policy: recursive rm of a home directory root is forbidden."
     - tools:
