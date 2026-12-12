@@ -664,3 +664,8 @@ tools:
     task: allow
     browser: allow
   approvalMode: write
+defaultThinkingLevel: high
+statusLine:
+  compactThinkingLevel: false
+display:
+  showTokenUsage: true
