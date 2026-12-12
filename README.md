@@ -27,6 +27,12 @@ Choose your favorite font for your editor, IDE, terminal, etc.
 
 - [Input Mono](https://input.djr.com/)
 
+# Bun
+
+I don't use node, npm anymore, now bun.
+
+[Global bunfig toml](./bun/.bunfig.toml)
+
 # Rust
 
 My `cargo install` tools:

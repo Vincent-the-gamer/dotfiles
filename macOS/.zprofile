@@ -16,16 +16,11 @@ export PATH
 export UV_DEFAULT_INDEX="https://pypi.tuna.tsinghua.edu.cn/simple"
 
 # .local环境变量
-export PATH="/Users/aya/.local/bin:$PATH"
+export PATH="$HOME/.local/bin:$PATH"
 
 # Rustup工具链换源(用于安装/更新Rust)
 export RUSTUP_DIST_SERVER=https://mirrors.ustc.edu.cn/rust-static
 export RUSTUP_UPDATE_ROOT=https://mirrors.ustc.edu.cn/rust-static/rustup
-
-# Android环境变量
-export ANDROID_HOME=$HOME/android-sdk
-export PATH=$PATH:$ANDROID_HOME/platform-tools
-export NDK_HOME=$ANDROID_HOME/ndk/29.0.13113456
 
 # ffmpeg环境变量
 export PATH="$HOME/ffmpeg:$PATH"
