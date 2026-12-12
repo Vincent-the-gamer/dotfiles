@@ -1,0 +1,666 @@
+symbolPreset: nerd
+composer:
+  shape: claude
+theme:
+  dark: titanium
+  light: light
+update:
+  auto: false
+setupVersion: 3
+security:
+  enabled: true
+computer:
+  enabled: true
+bash:
+  patterns:
+    - match: sudo
+      approval: deny
+    - match: sudo *
+      approval: deny
+    - match: doas
+      approval: deny
+    - match: doas *
+      approval: deny
+    - match: su
+      approval: deny
+    - match: su *
+      approval: deny
+    - match: rm -rf /
+      approval: deny
+    - match: rm -fr /
+      approval: deny
+    - match: rm -r -f /
+      approval: deny
+    - match: rm -f -r /
+      approval: deny
+    - match: rm -rf //
+      approval: deny
+    - match: rm -fr //
+      approval: deny
+    - match: rm -rf /System*
+      approval: deny
+    - match: rm -rf /Library*
+      approval: deny
+    - match: rm -rf /usr*
+      approval: deny
+    - match: rm -rf /bin*
+      approval: deny
+    - match: rm -rf /sbin*
+      approval: deny
+    - match: rm -rf /etc*
+      approval: deny
+    - match: rm -rf /var*
+      approval: deny
+    - match: rm -rf /private*
+      approval: deny
+    - match: rm -rf /opt*
+      approval: deny
+    - match: rm -rf /Applications*
+      approval: deny
+    - match: rm -rf /dev*
+      approval: deny
+    - match: rm -rf /cores*
+      approval: deny
+    - match: rm -rf /Volumes*
+      approval: deny
+    - match: rm -rf /boot*
+      approval: deny
+    - match: rm -rf /lib*
+      approval: deny
+    - match: rm -rf /proc*
+      approval: deny
+    - match: rm -rf /sys*
+      approval: deny
+    - match: rm -rf /root*
+      approval: deny
+    - match: rm -rf /Users
+      approval: deny
+    - match: rm -rf /Users/
+      approval: deny
+    - match: rm -rf /Users/guifeng
+      approval: deny
+    - match: rm -rf /Users/guifeng/
+      approval: deny
+    - match: rm -rf /home
+      approval: deny
+    - match: rm -rf /home/
+      approval: deny
+    - match: rm -rf ~
+      approval: deny
+    - match: rm -rf ~/
+      approval: deny
+    - match: rm -rf $HOME
+      approval: deny
+    - match: rm -rf $HOME/
+      approval: deny
+    - match: rm -rf .
+      approval: deny
+    - match: rm -rf ..
+      approval: deny
+    - match: dd of=/dev/*
+      approval: deny
+    - match: mkfs*
+      approval: deny
+    - match: diskutil erase*
+      approval: deny
+    - match: diskutil apfs delete*
+      approval: deny
+    - match: diskutil partitionDisk*
+      approval: deny
+    - match: diskutil zeroDisk*
+      approval: deny
+    - match: shutdown*
+      approval: deny
+    - match: reboot*
+      approval: deny
+    - match: halt*
+      approval: deny
+    - match: poweroff*
+      approval: deny
+    - match: kill -9 1
+      approval: deny
+    - match: kill -9 -1
+      approval: deny
+    - match: "*>*"
+      approval: prompt
+    - match: "*<*"
+      approval: prompt
+    - match: "*|*"
+      approval: prompt
+    - match: "*;*"
+      approval: prompt
+    - match: "*`*"
+      approval: prompt
+    - match: "*$(*"
+      approval: prompt
+    - match: find* -delete*
+      approval: prompt
+    - match: find* -exec*
+      approval: prompt
+    - match: find* -ok*
+      approval: prompt
+    - match: find* -fprint*
+      approval: prompt
+    - match: find* -fls*
+      approval: prompt
+    - match: fd* -x*
+      approval: prompt
+    - match: fd* -X*
+      approval: prompt
+    - match: fd* --exec*
+      approval: prompt
+    - match: rg*--pre*
+      approval: prompt
+    - match: git*--output*
+      approval: prompt
+    - match: git*--ext-diff*
+      approval: prompt
+    - match: git reflog expire*
+      approval: prompt
+    - match: git reflog delete*
+      approval: prompt
+    - match: git branch*-d*
+      approval: prompt
+    - match: git branch*-D*
+      approval: prompt
+    - match: git branch*-m*
+      approval: prompt
+    - match: git branch*-M*
+      approval: prompt
+    - match: git branch*--delete*
+      approval: prompt
+    - match: git branch*--move*
+      approval: prompt
+    - match: git branch*-f*
+      approval: prompt
+    - match: git branch*--force*
+      approval: prompt
+    - match: git tag*-d*
+      approval: prompt
+    - match: git tag*--delete*
+      approval: prompt
+    - match: sort*-o*
+      approval: prompt
+    - match: sort*--output*
+      approval: prompt
+    - match: sort*--compress-program*
+      approval: prompt
+    - match: cd
+      approval: allow
+    - match: cd *
+      approval: allow
+    - match: ls
+      approval: allow
+    - match: ls *
+      approval: allow
+    - match: pwd
+      approval: allow
+    - match: pwd *
+      approval: allow
+    - match: cat
+      approval: allow
+    - match: cat *
+      approval: allow
+    - match: head
+      approval: allow
+    - match: head *
+      approval: allow
+    - match: tail
+      approval: allow
+    - match: tail *
+      approval: allow
+    - match: wc
+      approval: allow
+    - match: wc *
+      approval: allow
+    - match: file
+      approval: allow
+    - match: file *
+      approval: allow
+    - match: stat
+      approval: allow
+    - match: stat *
+      approval: allow
+    - match: du
+      approval: allow
+    - match: du *
+      approval: allow
+    - match: df
+      approval: allow
+    - match: df *
+      approval: allow
+    - match: tree
+      approval: allow
+    - match: tree *
+      approval: allow
+    - match: grep
+      approval: allow
+    - match: grep *
+      approval: allow
+    - match: rg
+      approval: allow
+    - match: rg *
+      approval: allow
+    - match: ag
+      approval: allow
+    - match: ag *
+      approval: allow
+    - match: ack
+      approval: allow
+    - match: ack *
+      approval: allow
+    - match: find
+      approval: allow
+    - match: find *
+      approval: allow
+    - match: fd
+      approval: allow
+    - match: fd *
+      approval: allow
+    - match: jq
+      approval: allow
+    - match: jq *
+      approval: allow
+    - match: echo
+      approval: allow
+    - match: echo *
+      approval: allow
+    - match: printf
+      approval: allow
+    - match: printf *
+      approval: allow
+    - match: which
+      approval: allow
+    - match: which *
+      approval: allow
+    - match: type
+      approval: allow
+    - match: type *
+      approval: allow
+    - match: command -v*
+      approval: allow
+    - match: uname
+      approval: allow
+    - match: uname *
+      approval: allow
+    - match: whoami
+      approval: allow
+    - match: whoami *
+      approval: allow
+    - match: id
+      approval: allow
+    - match: id *
+      approval: allow
+    - match: printenv
+      approval: allow
+    - match: printenv *
+      approval: allow
+    - match: env
+      approval: allow
+    - match: ps
+      approval: allow
+    - match: ps *
+      approval: allow
+    - match: pgrep
+      approval: allow
+    - match: pgrep *
+      approval: allow
+    - match: lsof
+      approval: allow
+    - match: lsof *
+      approval: allow
+    - match: basename
+      approval: allow
+    - match: basename *
+      approval: allow
+    - match: dirname
+      approval: allow
+    - match: dirname *
+      approval: allow
+    - match: realpath
+      approval: allow
+    - match: realpath *
+      approval: allow
+    - match: readlink
+      approval: allow
+    - match: readlink *
+      approval: allow
+    - match: md5
+      approval: allow
+    - match: md5 *
+      approval: allow
+    - match: md5sum
+      approval: allow
+    - match: md5sum *
+      approval: allow
+    - match: shasum
+      approval: allow
+    - match: shasum *
+      approval: allow
+    - match: sha1sum
+      approval: allow
+    - match: sha1sum *
+      approval: allow
+    - match: sha224sum
+      approval: allow
+    - match: sha224sum *
+      approval: allow
+    - match: sha256sum
+      approval: allow
+    - match: sha256sum *
+      approval: allow
+    - match: sha384sum
+      approval: allow
+    - match: sha384sum *
+      approval: allow
+    - match: sha512sum
+      approval: allow
+    - match: sha512sum *
+      approval: allow
+    - match: cksum
+      approval: allow
+    - match: cksum *
+      approval: allow
+    - match: b2sum
+      approval: allow
+    - match: b2sum *
+      approval: allow
+    - match: diff*-o*
+      approval: prompt
+    - match: diff*--output*
+      approval: prompt
+    - match: diff
+      approval: allow
+    - match: diff *
+      approval: allow
+    - match: cmp
+      approval: allow
+    - match: cmp *
+      approval: allow
+    - match: comm
+      approval: allow
+    - match: comm *
+      approval: allow
+    - match: column
+      approval: allow
+    - match: column *
+      approval: allow
+    - match: cut
+      approval: allow
+    - match: cut *
+      approval: allow
+    - match: tr
+      approval: allow
+    - match: tr *
+      approval: allow
+    - match: nl
+      approval: allow
+    - match: nl *
+      approval: allow
+    - match: fold
+      approval: allow
+    - match: fold *
+      approval: allow
+    - match: paste
+      approval: allow
+    - match: paste *
+      approval: allow
+    - match: git status*
+      approval: allow
+    - match: git log*
+      approval: allow
+    - match: git diff*
+      approval: allow
+    - match: git show*
+      approval: allow
+    - match: git branch
+      approval: allow
+    - match: git branch --list*
+      approval: allow
+    - match: git branch -l*
+      approval: allow
+    - match: git branch -a*
+      approval: allow
+    - match: git branch -v*
+      approval: allow
+    - match: git branch -vv*
+      approval: allow
+    - match: git branch --show-current*
+      approval: allow
+    - match: git tag
+      approval: allow
+    - match: git tag -l*
+      approval: allow
+    - match: git tag --list*
+      approval: allow
+    - match: git remote
+      approval: allow
+    - match: git remote -v*
+      approval: allow
+    - match: git remote show*
+      approval: allow
+    - match: git rev-parse*
+      approval: allow
+    - match: git describe*
+      approval: allow
+    - match: git blame*
+      approval: allow
+    - match: git grep*
+      approval: allow
+    - match: git ls-files*
+      approval: allow
+    - match: git ls-tree*
+      approval: allow
+    - match: git cat-file*
+      approval: allow
+    - match: git reflog*
+      approval: allow
+    - match: git stash list*
+      approval: allow
+    - match: git worktree list*
+      approval: allow
+    - match: git shortlog*
+      approval: allow
+    - match: git whatchanged*
+      approval: allow
+    - match: git count-objects*
+      approval: allow
+    - match: git for-each-ref*
+      approval: allow
+    - match: git merge-base*
+      approval: allow
+    - match: git name-rev*
+      approval: allow
+    - match: git check-ignore*
+      approval: allow
+    - match: git check-attr*
+      approval: allow
+    - match: git var*
+      approval: allow
+    - match: git --version*
+      approval: allow
+    - match: git config*--get*
+      approval: allow
+    - match: git config*--list*
+      approval: allow
+    - match: node --version*
+      approval: allow
+    - match: node -v*
+      approval: allow
+    - match: python --version*
+      approval: allow
+    - match: python3 --version*
+      approval: allow
+    - match: bun --version*
+      approval: allow
+    - match: deno --version*
+      approval: allow
+    - match: npm --version*
+      approval: allow
+    - match: pnpm --version*
+      approval: allow
+    - match: yarn --version*
+      approval: allow
+    - match: rustc --version*
+      approval: allow
+    - match: cargo --version*
+      approval: allow
+    - match: go version*
+      approval: allow
+    - match: java -version*
+      approval: allow
+    - match: npm ls*
+      approval: allow
+    - match: npm list*
+      approval: allow
+    - match: npm view*
+      approval: allow
+    - match: npm outdated*
+      approval: allow
+    - match: npm config get*
+      approval: allow
+    - match: npm pkg get*
+      approval: allow
+    - match: pnpm list*
+      approval: allow
+    - match: pnpm ls*
+      approval: allow
+    - match: pnpm why*
+      approval: allow
+    - match: pnpm outdated*
+      approval: allow
+    - match: pnpm config get*
+      approval: allow
+    - match: yarn list*
+      approval: allow
+    - match: yarn why*
+      approval: allow
+    - match: yarn info*
+      approval: allow
+    - match: yarn config get*
+      approval: allow
+    - match: pip list*
+      approval: allow
+    - match: pip show*
+      approval: allow
+    - match: pip freeze*
+      approval: allow
+    - match: pip config list*
+      approval: allow
+    - match: pip3 list*
+      approval: allow
+    - match: pip3 show*
+      approval: allow
+    - match: pip3 freeze*
+      approval: allow
+    - match: go env*
+      approval: allow
+    - match: go list*
+      approval: allow
+    - match: go doc*
+      approval: allow
+    - match: docker ps*
+      approval: allow
+    - match: docker images*
+      approval: allow
+    - match: docker logs*
+      approval: allow
+    - match: docker inspect*
+      approval: allow
+    - match: kubectl get*
+      approval: allow
+    - match: kubectl describe*
+      approval: allow
+    - match: kubectl logs*
+      approval: allow
+    - match: "*"
+      approval: prompt
+  gitGuard: true
+  allowCompoundCommands: true
+toolInterceptor:
+  enabled: true
+  rules:
+    - tools:
+        - bash
+        - eval
+      pattern: \b(sudo|doas)(\s|$)
+      flags: i
+      message: "Blocked by safety policy: privilege escalation (sudo/doas) is forbidden."
+    - tools:
+        - bash
+        - eval
+      pattern: \bsu(\s|$)
+      flags: i
+      message: "Blocked by safety policy: switching users (su) is forbidden."
+    - tools:
+        - bash
+        - eval
+      pattern: \brm\s+(?=(?:[^\s]+\s+)*-[^\s]*[rR][^\s]*\s)[^\n]*?(?:\s|^)["']?/+(?:(?=\s|$|["'])|(?:System|Library|usr|bin|sbin|etc|var|private|opt|Applications|dev|cores|Volumes|boot|lib|proc|sys|root)(?=[/\s"']|$))
+      flags: i
+      message: "Blocked by safety policy: recursive rm of an operating-system directory is forbidden."
+    - tools:
+        - bash
+        - eval
+      pattern: \brm\s+(?=(?:[^\s]+\s+)*-[^\s]*[rR][^\s]*\s)[^\n]*?(?:\s|^)["']?(?:~|\$HOME|\$\{HOME\}|/Users|/Users/guifeng|/home)/?(?=["']?(?:\s|$))
+      flags: i
+      message: "Blocked by safety policy: recursive rm of a home directory root is forbidden."
+    - tools:
+        - bash
+        - eval
+      pattern: \brm\s+(?=(?:[^\s]+\s+)*-[^\s]*[rR][^\s]*\s)[^\n]*?(?:\s|^)["']?/\*["']?(?=\s|$)
+      flags: i
+      message: "Blocked by safety policy: recursive rm of the root wildcard is forbidden."
+    - tools:
+        - bash
+        - eval
+      pattern: \brm\s+(?=(?:[^\s]+\s+)*-[^\s]*[rR][^\s]*\s)[^\n]*(?:\s|^)["']?\*["']?(?=\s|$)
+      flags: i
+      message: "Blocked by safety policy: recursive rm with a bare * wildcard is forbidden."
+    - tools:
+        - bash
+        - eval
+      pattern: \b(?:chmod|chown)\s+(?=[^\n]*-(?:[^\s]*[rR]|--recursive)(?:\s|$))[^\n]*?(?:\s|^)["']?/+(?:(?=\s|$|["'])|(?:System|Library|usr|bin|sbin|etc|var|private|opt|Applications|dev|cores|Volumes|boot|lib|proc|sys|root)(?=[/\s"']|$))
+      flags: i
+      message: "Blocked by safety policy: recursive chmod/chown of an operating-system directory is forbidden."
+    - tools:
+        - bash
+        - eval
+      pattern: \b(curl|wget)\b[^\n|]*\|\s*(?:sudo\s+)?(?:ba|z|da|k)?sh\b
+      flags: i
+      message: "Blocked by safety policy: piping a download into a shell is forbidden."
+    - tools:
+        - bash
+        - eval
+      pattern: \bmkfs(?:\.\w+)?\b
+      flags: i
+      message: "Blocked by safety policy: filesystem creation (mkfs) is forbidden."
+    - tools:
+        - bash
+        - eval
+      pattern: \bdd\b[^\n]*\bof=["']?/dev/(?:disk|sd|nvme|rdisk|hd)
+      flags: i
+      message: "Blocked by safety policy: writing raw disk devices with dd is forbidden."
+    - tools:
+        - bash
+        - eval
+      pattern: \bdiskutil\s+(?:erase\w*|apfs\s+delete\w*|partitionDisk|zeroDisk)
+      flags: i
+      message: "Blocked by safety policy: disk erase/partition commands are forbidden."
+    - tools:
+        - bash
+        - eval
+      pattern: \b(shutdown|reboot|halt|poweroff)(\s|$)
+      flags: i
+      message: "Blocked by safety policy: shutdown/reboot commands are forbidden."
+    - tools:
+        - bash
+        - eval
+      pattern: ":\\s*\\(\\s*\\)\\s*\\{[^}]*:\\s*\\|\\s*:"
+      message: "Blocked by safety policy: fork bomb is forbidden."
+tools:
+  approvalKeys: strict
+  approval:
+    eval: prompt
+    task: allow
+    browser: allow
+  approvalMode: write

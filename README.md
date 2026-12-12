@@ -6,16 +6,15 @@
 
 # Notice
 
-If a dotfile has difference between `local` and `global`, then:
-
-- `.xxx` for local configs.
-- `.xxx-global` for global configs.
-
 `.gitattributes` is named `.gitattributes-example` to avoid it change info of this repo, rename it back to use.
 
 For _Rust_ global config, please rename `cargo-config.toml` to config.toml, and put this file into `~/.cargo` folder.
 
 Otherwise, use it's original name.
+
+## AI Agent
+
+I use [Oh My Pi](https://github.com/can1357/oh-my-pi), config [here](./oh-my-pi/.omp/agent/config.yml).
 
 # macOS Setup
 
