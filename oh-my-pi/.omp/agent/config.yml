@@ -669,3 +669,5 @@ statusLine:
   compactThinkingLevel: false
 display:
   showTokenUsage: true
+telemetry:
+  otlpExportEnabled: false
