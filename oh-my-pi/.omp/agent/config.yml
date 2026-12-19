@@ -13,6 +13,8 @@ computer:
   enabled: true
 bash:
   patterns:
+    - match: "*sfltool *resetbtm*"
+      approval: deny
     - match: sudo
       approval: deny
     - match: sudo *
